@@ -1,0 +1,28 @@
+LEARNFLOW – START HERE (WINDOWS)
+=================================
+
+1. Extract the ZIP.
+2. Open the extracted folder in VS Code. It must show package.json, backend, frontend.
+3. Open VS Code Terminal.
+4. Run: npm run install:all
+5. Run: Copy-Item backend/.env.example backend/.env
+6. Edit backend/.env:
+   - MONGODB_URI: your running local MongoDB or Atlas connection
+   - JWT_SECRET: your own long random private value
+   - PAYPAL_MODE=sandbox
+   - PAYPAL_CLIENT_ID and PAYPAL_CLIENT_SECRET: your PayPal Sandbox app values
+   - If these PayPal values are not configured, browsing/login works but payment remains disabled.
+7. Run: npm run seed
+8. Run: npm run dev
+9. Open: http://localhost:5173
+
+LOCAL APP DEMO ACCOUNTS (after seed)
+Student: student@example.com / password123
+Admin:   admin@example.com / admin123
+
+IMPORTANT:
+- Student/Admin demo login is NOT Gmail login.
+- PayPal Sandbox buyer account is separate from Student/Admin login.
+- PayPal Client Secret, JWT secret, MongoDB password and buyer password are private.
+- Payment will not work until valid PayPal Sandbox app credentials are configured.
+- For the teacher's laptop, repeat the setup steps on that laptop.
